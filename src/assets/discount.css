@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background-color: #ef5350; /* main red background */
+  font-family: 'Poppins', sans-serif;
+}
+
+.discount-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}

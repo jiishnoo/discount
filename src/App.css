@@ -1,0 +1,32 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.app {
+  height: 727px;
+  width: 100%;
+  background: linear-gradient(to bottom right, rgb(96, 0, 0), rgb(179, 0, 0), rgb(255, 77, 77));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.heading {
+  text-align: center;
+  color: #fff;
+  font-family: 'Times New Roman', Times, serif;
+  padding: 15px;
+  font-size: 42px;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.paragraph {
+  text-align: center;
+  color: #ffe6e6;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
